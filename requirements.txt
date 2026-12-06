@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nbformat
+ipython
+requests
+openpyxl
