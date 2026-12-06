@@ -1,5 +1,5 @@
 # NCAA Football: The Economics of Winning
-
+## Video link : https://youtu.be/2zLvaoc6pSg
 IS 4487 Final Project
 
 Team: Patrick, Caelan, Carter, Valentina
@@ -43,6 +43,3 @@ on the 2024 test season, compared with 58.12% for the baseline.
 - charts/: presentation visualizations
 - scripts/: original data processing and modeling scripts
 
-## Presentation
-
-Add the final video URL to the top of the notebook.
